@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarjeta Digital | AHSOMI</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+      color: #f8fafc;
+    }
+    .card {
+      width: 100%;
+      max-width: 400px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 20px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+    }
+    .avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #38bdf8;
+      margin-bottom: 1rem;
+      background: #0f172a;
+    }
+    h1 { font-size: 1.4rem; margin-bottom: 0.25rem; }
+    .role { color: #38bdf8; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.75rem; }
+    .bio { color: #cbd5e1; font-size: 0.9rem; margin-bottom: 1.5rem; line-height: 1.5; }
+    .links { display: flex; flex-direction: column; gap: 0.75rem; }
+    .btn {
+      display: block;
+      padding: 0.85rem 1rem;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: 0.95; }
+    .whatsapp { background: #22c55e; color: #052e16; }
+    .call { background: #38bdf8; color: #082f49; }
+    .web { background: #334155; color: #f8fafc; border: 1px solid #475569; }
+    .vcard { background: transparent; color: #38bdf8; border: 1px dashed #38bdf8; margin-top: 0.25rem; }
+    .footer { margin-top: 1.5rem; font-size: 0.78rem; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <!-- Cambia "logo.jpg" por el nombre de tu logo o foto en la misma carpeta -->
+    <img class="avatar" src="logo.jpg" alt="AHSOMI" />
+
+    <h1>AHSOMI</h1>
+    <p class="role">Especialidad · Servicios · Asesoría</p>
+    <p class="bio">Atención rápida y soluciones a tu medida. Contáctame directamente con un toque.</p>
+
+    <div class="links">
+      <a class="btn whatsapp" href="https://wa.me/5217141080812?text=Hola,%20vi%20tu%20tarjeta%20digital" target="_blank" rel="noopener">
+        Enviar WhatsApp
+      </a>
+      <a class="btn call" href="tel:+5217141080812">
+        Llamar ahora
+      </a>
+      <a class="btn web" href="https://influenciapublicitaria.com.mx/" target="_blank" rel="noopener">
+        Visitar Sitio Web
+      </a>
+      <a class="btn web" href="https://maps.google.com" target="_blank" rel="noopener">
+        Cómo llegar (Ubicación)
+      </a>
+      <!-- Botón opcional para descargar contacto directo al teléfono -->
+      <a class="btn vcard" href="contacto.vcf" download>
+        Guardar en Contactos
+      </a>
+    </div>
+
+    <p class="footer">Escanea o comparte este enlace</p>
+  </main>
+</body>
+</html>
